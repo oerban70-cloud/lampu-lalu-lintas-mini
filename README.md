@@ -8,7 +8,7 @@ saat hijau: fase hijau dipersingkat (setelah minimal dua detik) supaya
 giliran menyeberang datang lebih cepat.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/v0EvVlrlcfg
 
 ## Komponen
 
